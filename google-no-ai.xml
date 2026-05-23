@@ -1,0 +1,12 @@
+<OpenSearchDescription
+    xmlns="http://a9.com/-/spec/opensearch/1.1/"
+    xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+    <ShortName>Google (No AI)</ShortName>
+    <Description>Google Search (Web results only, SafeSearch off, no personalization)</Description>
+    <InputEncoding>UTF-8</InputEncoding>
+    <Image width="16" height="16" type="image/x-icon">https://www.google.com/favicon.ico</Image>
+    <Url type="text/html" method="get"
+        template="https://www.google.com/search?q={searchTerms}&amp;udm=14&amp;safe=off&amp;pws=0" />
+    <Url type="application/x-suggestions+json"
+        template="https://suggestqueries.google.com/complete/search?client=chrome&amp;q={searchTerms}" />
+</OpenSearchDescription>
