@@ -1,0 +1,13 @@
+<OpenSearchDescription
+    xmlns="http://a9.com/-/spec/opensearch/1.1/"
+    xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+    <ShortName>Brave (No AI)</ShortName>
+    <Description>Brave Search: private, independent (No AI answers or summaries)</Description>
+    <InputEncoding>UTF-8</InputEncoding>
+    <Image width="32" height="32" type="image/png">
+        https://cdn.search.brave.com/serp/v1/static/brand/eebf5f2ce06b0b0ee6bbd72d7e18621d4618b9663471d42463c692d019068072-brave-lion-favicon.png</Image>
+    <Url type="text/html" method="get"
+        template="https://search.brave.com/search?q={searchTerms}&amp;answerwithai=0&amp;summary=0" />
+    <Url type="application/x-suggestions+json" method="get"
+        template="https://search.brave.com/api/suggest?q={searchTerms}" />
+</OpenSearchDescription>

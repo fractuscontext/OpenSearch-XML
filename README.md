@@ -1,5 +1,12 @@
-# OpenSearch Browser Addon - Google Unfiltered
+# OpenSearch Browser Addons
 
-OpenSearch browser addon - Google (No AI, no personalisation, no safe search)
+OpenSearch browser addons for:
 
-[Install here](https://fractuscontext.github.io/OpenSearch-XML/index.html) - Supports Firefox
+- Google (No AI, no personalisation, no safe search)
+- Brave (No AI answers, no summaries)
+
+[Install here](https://fractuscontext.github.io/OpenSearch-XML/install.html) - Supports Firefox
+
+> Also see [Mycroft Project](https://mycroftproject.com/dlstats.php)
+
+> [Librewolf Docs: Search Engines](https://librewolf.net/docs/faq/#how-do-i-add-a-search-engine)
